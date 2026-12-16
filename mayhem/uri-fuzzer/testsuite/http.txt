@@ -1,0 +1,1 @@
+https://user:pw@example.com:8080/path/a%20b.gltf?q=1#frag

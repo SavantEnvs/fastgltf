@@ -1,0 +1,9 @@
+project: savantenvs/fastgltf
+target: gltf-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gltf-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/gltf_fuzzer
+    libfuzzer: true
+    timeout: 10

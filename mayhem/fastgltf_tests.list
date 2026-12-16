@@ -1,0 +1,142 @@
+Test matrix transpose
+Extension KHR_texture_basisu
+Test if glTF type detection works
+Relational vector operations
+Scenes without nodes keep their indices
+Test flagged_optional<T> comparisons with std::nullopt
+Extension KHR_materials_pbrSpecularGlossiness
+Matrix operations
+Vector operations
+Extension KHR_node_hoverability
+Extension KHR_materials_variant
+Reject glTFs with invalid enum values
+Detect inf/NaN values in node transforms
+Load basic GLB file
+Validate POSITION component types
+Simple URIs
+Reject empty linearAxes/angularAxes
+Try writing a glTF with all buffers and images
+Test TRS parsing and optional decomposition
+Extension KHR_draco_mesh_compression
+Extension KHR_materials_ior and KHR_materials_iridescence
+Test extension stringification
+Extension KHR_materials_emissive_strength
+Test glTF file loading
+Test data type conversion
+KHR_gaussian_splatting: missing required field is rejected
+External loading options preserve embedded and remote image sources
+Extension KHR_physics_rigid_bodies complex
+Test generic URIs
+Test flagged_optional<T> converting move assignment
+Extension KHR_materials_retroreflection
+Test all local models and re-export them
+Detect valid/invalid version strings
+Reject missing primitives array
+EXT_lights_image_based: a light missing a required member is rejected
+Extension KHR_materials_anisotropy
+Half float deserialization
+Test constructors
+KHR_lights_punctual: node with matrix and no light extension
+Test shrinking vectors
+Test accessor
+Test percent-encoded URIs in glTF
+Nested small_vector
+Test moving vectors with inline storage
+Test extras callback
+Test move-only types with small_vector
+Test boxed_optional<T> copy and move operations
+Quaternion operations - float
+Box hashing
+Vector initialization
+Box constructors
+Test static_vector allocator behaviour
+Test optional<T> float specialization
+Extension KHR_materials_clearcoat
+Validate sparse accessor parsing
+Extension KHR_implicit_shapes
+Generate mesh indices
+Test static_vector constructors
+Loading some basic glTF
+Test resizing and allocation behaviour
+Matrix initialization
+Test simple glTF composition
+Test all variants of CRC32-C hashing
+Percent encoding
+Test reusing moved-from small_vector
+Test pretty-print
+Test flagged_optional<T> comparisons between optionals
+KHR_gaussian_splatting: non-points primitive fails validation
+Loading glTF animation
+Extension KHR_meshopt_compression
+KHR_gaussian_splatting: explicit projection and sortingMethod
+Test flagged_optional<T> in constant expressions
+binary32<->binary16 full sweep
+Validate models with re-used parser
+Loading glTF skins
+Test empty scene omits nodes array
+Box equality
+Extension KHR_node_selectability
+Extension KHR_node_visibility
+Validate escaped/percent-encoded URI
+Test basic optional interface
+Extension KHR_materials_sheen
+Reject glTF indices which are equal to the sentinel value
+Detect invalid or unsupported versions
+External buffer and image loading options are independent
+Extension EXT_lights_image_based
+Extension KHR_lights_punctual
+Extension KHR_physics_rigid_bodies simple
+Extension KHR_gaussian_splatting
+Expected<T> with references
+Quaternion operations - double
+Validate morph target parsing
+Test URI normalization and removing backslashes
+Verify uabs functionality
+Expected<T> constructors
+Try writing a GLB with all buffers and images
+Test flagged_optional<T> or_else
+Extension KHR_texture_transform
+KHR_materials_diffuse_transmission
+Test normalized accessor data conversion
+Extension KHR_materials_unlit
+Test allocation callbacks for embedded buffers
+URI copy and move behavior
+Component type tests
+External loading options report missing local files
+Test copying vectors
+Test matrix data padding
+Test flagged_optional<T> comparisons with values
+Extension KHR_materials_specular
+Test vectors with polymorphic allocators
+Version comparisons
+Float to half conversion
+Data URI parsing
+Test static_vector three-way comparison
+Test sparse accessor
+Reject out of bounds material variant indices
+Read glTF\, write it\, and then read it again and validate
+Test unicode characters
+Test flagged_optional<T> swap
+Error formatting
+Check base64 decoding
+Rewrite read glTF with multiple material extensions
+small_vector exception behavior
+Integer accessor bounds with really big/small floats
+Extension EXT_mesh_gpu_instancing
+string<->enum conversion functions
+Error on duplicated keys
+Test floating point round-trip precision
+Extension KHR_materials_dispersion
+Test Unicode exporting
+Test accessors min/max
+Extension GODOT_single_root
+Loading glTF cameras
+Test flagged_optional<T> copy and move operations
+Test little-endian correctness
+Single-value material extensions keep their presence
+Extension KHR_materials_volume and KHR_materials_transmission
+Test base64 buffer decoding
+Percent decoding
+Check base64 utility functions
+Allocator behavior
+Test Accessor::updateBoundsToInclude

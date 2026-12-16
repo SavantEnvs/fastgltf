@@ -1,0 +1,9 @@
+project: savantenvs/fastgltf
+target: base64-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/base64-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/base64_fuzzer
+    libfuzzer: true
+    timeout: 10
